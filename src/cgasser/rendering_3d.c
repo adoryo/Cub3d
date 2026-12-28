@@ -57,7 +57,7 @@ void	wall_height_calculation(t_data	*data)
 	data->render.raw_start_y = (WIN_HEIGHT / 2)
 		- (data->render.wall_height / 2);
 	data->render.end_y = (WIN_HEIGHT / 2) + (data->render.wall_height / 2);
-	data->render.start_y = data->render.raw_start_y;
+	data->render.start_y = ceil(data->render.raw_start_y);
 	if (data->render.start_y < 0)
 		data->render.start_y = 0;
 	if (data->render.end_y >= WIN_HEIGHT)
