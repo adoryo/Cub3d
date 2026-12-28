@@ -16,7 +16,7 @@
 
 int	main(int argc, char **argv)
 {
-	t_data data;
+	t_data	data;
 
 	ft_init(&data);
 	if (parser_main(&data, argv[1], argc) == 1)
