@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_game.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: cgasser <cgasser@student.42lausanne.ch>    +#+  +:+       +#+        */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/05 14:43:41 by cgasser           #+#    #+#             */
-/*   Updated: 2026/12/21 14:22:04 by cgasser          ###   ####lausanne.ch   */
+/*   Updated: 2026/12/28 08:25:44 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

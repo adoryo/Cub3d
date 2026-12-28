@@ -1,0 +1,11 @@
+﻿id;niveau;etat;secondes;code;detail
+v_spawn_n;mandatory;PASS;0.42;0;fenêtre ouverte puis fermée via ESC
+v_spawn_s;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_spawn_e;mandatory;PASS;0.427;0;fenêtre ouverte puis fermée via ESC
+v_spawn_w;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_minimum;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_subject_example;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_irregular;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_ragged_right;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_space_courtyard;mandatory;PASS;0.429;0;fenêtre ouverte puis fermée via ESC
+v_trailing_spaces;mandatory;PASS;0.428;0;fenêtre ouverte puis fermée via ESC

@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   raycasting.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/28 07:48:24 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/28 07:48:24 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cgasser.h"
 #include "atrombel.h"
@@ -12,7 +23,6 @@ void	draw_ray(t_data *data, double dist_wall)
 
 	start_x = (int)(data->player.x * data->display.scale);
 	start_y = (int)(data->player.y * data->display.scale);
-
 	end_x = start_x
 		+ (int)(cos(data->ray.angle_abs) * dist_wall * data->display.scale);
 	end_y = start_y
@@ -37,22 +47,24 @@ t_img	*select_texture(t_data *data)
 // Calculates the exact wall intersection coordinates in map units.
 void	calculate_hit_point(t_data *data)
 {
-	data->ray.hit_x = cos(data->ray.angle_abs) * data->render.dist_wall + data->ray.x;
-	data->ray.hit_y = sin(data->ray.angle_abs) * data->render.dist_wall + data->ray.y;
+	data->ray.hit_x = cos(data->ray.angle_abs)
+		* data->render.dist_wall + data->ray.x;
+	data->ray.hit_y = sin(data->ray.angle_abs)
+		* data->render.dist_wall + data->ray.y;
 }
 
 void	calculate_texture_x(t_data *data, t_img *texture)
 {
 	if (data->ray.hit_side == NORTH || data->ray.hit_side == SOUTH)
-		data->ray.texture_x =
-			(data->ray.hit_x - (int)data->ray.hit_x) * texture->wh;
+		data->ray.texture_x = (data->ray.hit_x - (int)data->ray.hit_x)
+			* texture->wh;
 	else
-		data->ray.texture_x =
-			(data->ray.hit_y - (int)data->ray.hit_y) * texture->wh;
+		data->ray.texture_x = (data->ray.hit_y - (int)data->ray.hit_y)
+			* texture->wh;
 }
 
 //t_img	*texture; Pointer to the texture of the wall face hit by the current ray
-int raycasting_main(t_data* data)
+int	raycasting_main(t_data	*data)
 {
 	t_img	*texture;
 
@@ -64,7 +76,6 @@ int raycasting_main(t_data* data)
 		raycasting_init(data);
 		data->render.dist_wall = ray_dda(&data->ray, &data->map);
 		calculate_hit_point(data);
-		// draw_ray(data, data->render.dist_wall);// a delete maybe
 		texture = select_texture(data);
 		calculate_texture_x(data, texture);
 		data->render.column_x = RAY_COUNT - data->render.nbr_ray;

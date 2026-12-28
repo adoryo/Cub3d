@@ -1,0 +1,20 @@
+==7202== Memcheck, a memory error detector
+==7202== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==7202== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==7202== Command: /home/atrombel/42/4/cub3d/cub3D maps/invalid/t_so_missing.cub
+==7202== Parent PID: 7168
+==7202== 
+==7202== 
+==7202== FILE DESCRIPTORS: 4 open (3 std) at exit.
+==7202== Open file descriptor 3: /home/atrombel/42/4/cub3d/cub3d_tests/results/20261228_093146_090248/t_so_missing.valgrind.log
+==7202==    <inherited from parent>
+==7202== 
+==7202== 
+==7202== HEAP SUMMARY:
+==7202==     in use at exit: 0 bytes in 0 blocks
+==7202==   total heap usage: 60 allocs, 60 frees, 961 bytes allocated
+==7202== 
+==7202== All heap blocks were freed -- no leaks are possible
+==7202== 
+==7202== For lists of detected and suppressed errors, rerun with: -s
+==7202== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

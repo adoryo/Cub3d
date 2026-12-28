@@ -6,7 +6,7 @@
 /*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/18 13:56:00 by atrombel          #+#    #+#             */
-/*   Updated: 2026/12/23 16:39:46 by atrombel         ###   ########.fr       */
+/*   Updated: 2026/12/28 08:11:05 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ int		parser_file_type_check(char *path_to_map);
 int		parser_map_open_check(char *path_to_map, t_data *data);
 int		parser_identifier_check(t_data *data);
 int		id_storage_path(char *current_line, t_data *data, int i, int mode);
-int		id_storage_path_utils(char *current_line, t_data *data, int mode);
+int		id_storage_path_utils(char *current_line, t_data *data, int mode, int i);
 int		space_newline_skipper(char *current_line, int i);
 int		find_next_whitespace(char *current_line, int i);
 int		word_check(char *current_line, int i, t_data *data);
@@ -59,6 +59,7 @@ void	free_all(t_data *data);
 int		parser_map_check(t_data *data);
 int		parser_map_player_check(char *line, t_data *data, int y);
 void	flood_fill_map(t_data *data, int x, int y, char **map);
+void	check_unvisited_cells(t_data *data, char **map_tmp);
 
 //raycasting
 int		raycasting_main(t_data* data);

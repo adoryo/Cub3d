@@ -1,0 +1,19 @@
+﻿id;niveau;etat;secondes;code;detail
+t_no_missing;mandatory;PASS;0.003;1;rejet propre avec Error et message explicite
+t_no_directory;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_no_empty;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_no_text;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_so_missing;mandatory;PASS;0.001;1;rejet propre avec Error et message explicite
+t_so_directory;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_so_empty;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_so_text;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_we_missing;mandatory;PASS;0.002;1;rejet propre avec Error et message explicite
+t_we_directory;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_we_empty;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_we_text;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_ea_missing;mandatory;PASS;0.001;1;rejet propre avec Error et message explicite
+t_ea_directory;mandatory;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_ea_empty;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_ea_text;mandatory;WARN;0.016;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_truncated;exploratoire;WARN;0.032;0;"message Error explicite mais sortie 0 ; statut exact non imposé"
+t_bad_key;exploratoire;FAIL;2.467;0;rejet sans diagnostic Error suivi d'un message

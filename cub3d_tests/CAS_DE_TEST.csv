@@ -1,0 +1,166 @@
+﻿ID;Catégorie;Niveau;Résultat attendu;Arguments (depuis le dossier de tests);Objectif
+v_spawn_n;maps valides;Mandatory;accept;maps/valid/v_spawn_n.cub;Pièce carrée, départ N. En regardant droit, le mur opposé à la direction du rayon expose sa face tournée vers le joueur.
+v_spawn_s;maps valides;Mandatory;accept;maps/valid/v_spawn_s.cub;Pièce carrée, départ S. En regardant droit, le mur opposé à la direction du rayon expose sa face tournée vers le joueur.
+v_spawn_e;maps valides;Mandatory;accept;maps/valid/v_spawn_e.cub;Pièce carrée, départ E. En regardant droit, le mur opposé à la direction du rayon expose sa face tournée vers le joueur.
+v_spawn_w;maps valides;Mandatory;accept;maps/valid/v_spawn_w.cub;Pièce carrée, départ W. En regardant droit, le mur opposé à la direction du rayon expose sa face tournée vers le joueur.
+v_minimum;maps valides;Mandatory;accept;maps/valid/v_minimum.cub;"Plus petite cellule entourée. Très proche des 4 murs ; tests clipping et ESC."
+v_subject_example;maps valides;Mandatory;accept;maps/valid/v_subject_example.cub;Petit exemple de carte de la page 10 du sujet.
+v_irregular;maps valides;Mandatory;accept;maps/valid/v_irregular.cub;Contours en escalier et lignes de tailles différentes, sans fuite.
+v_ragged_right;maps valides;Mandatory;accept;maps/valid/v_ragged_right.cub;Décalage et contour de droite irrégulier.
+v_space_courtyard;maps valides;Mandatory;accept;maps/valid/v_space_courtyard.cub;"Vide interne entouré de murs, non jouable ; espaces significatifs."
+v_trailing_spaces;maps valides;Mandatory;accept;maps/valid/v_trailing_spaces.cub;Espaces en fin de ligne après murs, à préserver.
+v_no_final_newline;maps valides;Mandatory;accept;maps/valid/v_no_final_newline.cub;EOF directement après le dernier mur, pas de LF final.
+v_header_order;maps valides;Mandatory;accept;maps/valid/v_header_order.cub;Ordre mélangé, multiples lignes vides et espaces entre identifiant et donnée.
+v_rgb_boundaries;maps valides;Mandatory;accept;maps/valid/v_rgb_boundaries.cub;"Couleurs aux bornes 0 et 255 ; F noir, C blanc."
+v_rgb_channels;maps valides;Mandatory;accept;maps/valid/v_rgb_channels.cub;F = rouge pur, C = bleu pur, repère de permutation des canaux.
+v_rgb_other_channels;maps valides;Mandatory;accept;maps/valid/v_rgb_other_channels.cub;"F = vert pur, C = rouge pur ; vérification complémentaire."
+v_odd_textures;maps valides;Mandatory;accept;maps/valid/v_odd_textures.cub;Dimensions non carrées et différentes sur chaque face, dont 1×1. Détecte wh/ht inversés et hypothèse 64×64.
+v_long_corridor_east;maps valides;Mandatory;accept;maps/valid/v_long_corridor_east.cub;Couloir de 1024 cellules, rayon quasi horizontal et distances très longues.
+v_long_corridor_south;maps valides;Mandatory;accept;maps/valid/v_long_corridor_south.cub;"Couloir vertical ; teste les axes opposés et la hauteur de map."
+v_wide_room;maps valides;Mandatory;accept;maps/valid/v_wide_room.cub;"Mur éloigné ; petite hauteur projetée et répétition/échantillonnage vertical."
+v_corner_near;maps valides;Mandatory;accept;maps/valid/v_corner_near.cub;Spawn à une case du coin : gros plan, clipping haut/bas, distances courtes.
+v_pillars;maps valides;Mandatory;accept;maps/valid/v_pillars.cub;Piliers, marches de profondeur, bords verticaux et intersections.
+v_diagonal_corner;maps valides;Mandatory;accept;maps/valid/v_diagonal_corner.cub;Coin pile sur une diagonale accessible. Tourner vers +/-45° et contrôler les fuites visuelles.
+v_labyrinth;maps valides;Mandatory;accept;maps/valid/v_labyrinth.cub;Labyrinthe fermé, couloirs, changements brusques de profondeur.
+v_disconnected_closed;maps valides;Exploratoire;accept;maps/exploratory/v_disconnected_closed.cub;Deux chambres entièrement closes dont une inaccessible. Le sujet ne demande pas leur connexité.
+v_all_same_texture;maps valides;Exploratoire;accept;maps/exploratory/v_all_same_texture.cub;"Les quatre chemins pointent vers le même fichier ; quatre faces restent des ressources valides."
+v_crlf;maps valides;Exploratoire;accept;maps/exploratory/v_crlf.cub;Fins de ligne Windows CRLF. Portabilité non précisée.
+v_header_tabs;maps valides;Exploratoire;accept;maps/exploratory/v_header_tabs.cub;Tabulations dans les identifiants, extension raisonnable mais non explicitement exigée.
+v_rgb_spaces;maps valides;Exploratoire;accept;maps/exploratory/v_rgb_spaces.cub;"Espaces autour des virgules ; le format exact de ces séparations reste à discuter."
+v_rgb_leading_zero;maps valides;Exploratoire;accept;maps/exploratory/v_rgb_leading_zero.cub;"Composantes à zéros initiaux, valeur décimale valide ; tolérance à discuter."
+v_rgb_same;maps valides;Exploratoire;accept;maps/exploratory/v_rgb_same.cub;F et C identiques : le sujet exige la capacité de les distinguer, pas forcément des valeurs différentes à chaque map.
+v_stress_256;maps valides;Exploratoire;accept;maps/exploratory/v_stress_256.cub;65 536 cases, flood fill récursif profond et rendu en grande pièce. Test de stress, pas une limite explicite.
+v_stress_very_long_line;maps valides;Exploratoire;accept;maps/exploratory/v_stress_very_long_line.cub;"Ligne de 8192 caractères et EOF ; stress GNL, buffers, traversal."
+a_no_argument;arguments / fichiers;Mandatory;reject;;"Aucun argument ; sortie contrôlée."
+a_missing_file;arguments / fichiers;Mandatory;reject;maps/invalid/does_not_exist.cub;Fichier introuvable.
+a_directory;arguments / fichiers;Mandatory;reject;fixtures/directory.cub;Chemin .cub désignant un dossier.
+a_empty_arg;arguments / fichiers;Mandatory;reject;;Argument vide.
+a_extra_arguments;arguments / fichiers;Exploratoire;reject;maps/valid/v_spawn_n.cub extra;Arguments surnuméraires : comportement exact non spécifié.
+a_wrong_extension;arguments / fichiers;Mandatory;reject;fixtures/wrong.txt;Contenu valide mais extension différente de .cub.
+a_double_extension;arguments / fichiers;Mandatory;reject;fixtures/wrong.cub.txt;Contenu valide mais extension différente de .cub.
+a_upper_extension;arguments / fichiers;Mandatory;reject;fixtures/wrong.CUB;Contenu valide mais extension différente de .cub.
+a_no_dot_extension;arguments / fichiers;Mandatory;reject;fixtures/cub;Contenu valide mais extension différente de .cub.
+a_empty_file;arguments / fichiers;Mandatory;reject;maps/invalid/a_empty_file.cub;Fichier vide.
+a_spaces_file;arguments / fichiers;Mandatory;reject;maps/invalid/a_spaces_file.cub;Fichier ne contenant que des espaces et LF.
+a_only_headers;arguments / fichiers;Mandatory;reject;maps/invalid/a_only_headers.cub;Tous les identifiants sans carte.
+a_only_map;arguments / fichiers;Mandatory;reject;maps/invalid/a_only_map.cub;Carte sans identifiants.
+h_missing_no;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_no.cub;Identifiant NO absent.
+h_duplicate_no;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_no.cub;Identifiant NO présent deux fois.
+h_missing_so;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_so.cub;Identifiant SO absent.
+h_duplicate_so;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_so.cub;Identifiant SO présent deux fois.
+h_missing_we;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_we.cub;Identifiant WE absent.
+h_duplicate_we;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_we.cub;Identifiant WE présent deux fois.
+h_missing_ea;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_ea.cub;Identifiant EA absent.
+h_duplicate_ea;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_ea.cub;Identifiant EA présent deux fois.
+h_missing_f;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_f.cub;Identifiant F absent.
+h_duplicate_f;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_f.cub;Identifiant F présent deux fois.
+h_missing_c;identifiants / RGB;Mandatory;reject;maps/invalid/h_missing_c.cub;Identifiant C absent.
+h_duplicate_c;identifiants / RGB;Mandatory;reject;maps/invalid/h_duplicate_c.cub;Identifiant C présent deux fois.
+h_unknown;identifiants / RGB;Mandatory;reject;maps/invalid/h_unknown.cub;Identifiant inconnu ZZ.
+h_wrong_case;identifiants / RGB;Mandatory;reject;maps/invalid/h_wrong_case.cub;Identifiant no au lieu de NO.
+h_prefix;identifiants / RGB;Mandatory;reject;maps/invalid/h_prefix.cub;NOPE ne doit pas être accepté comme NO.
+h_joined;identifiants / RGB;Exploratoire;reject;maps/exploratory/h_joined.cub;Pas de séparation entre NO et son chemin.
+h_no_texture_path;identifiants / RGB;Mandatory;reject;maps/invalid/h_no_texture_path.cub;NO sans argument.
+h_texture_extra_token;identifiants / RGB;Mandatory;reject;maps/invalid/h_texture_extra_token.cub;Deux chemins pour NO.
+t_no_missing;textures;Mandatory;reject;maps/invalid/t_no_missing.cub;"NO: missing; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_no_directory;textures;Mandatory;reject;maps/invalid/t_no_directory.cub;"NO: directory; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_no_empty;textures;Mandatory;reject;maps/invalid/t_no_empty.cub;"NO: empty; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_no_text;textures;Mandatory;reject;maps/invalid/t_no_text.cub;"NO: text; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_so_missing;textures;Mandatory;reject;maps/invalid/t_so_missing.cub;"SO: missing; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_so_directory;textures;Mandatory;reject;maps/invalid/t_so_directory.cub;"SO: directory; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_so_empty;textures;Mandatory;reject;maps/invalid/t_so_empty.cub;"SO: empty; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_so_text;textures;Mandatory;reject;maps/invalid/t_so_text.cub;"SO: text; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_we_missing;textures;Mandatory;reject;maps/invalid/t_we_missing.cub;"WE: missing; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_we_directory;textures;Mandatory;reject;maps/invalid/t_we_directory.cub;"WE: directory; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_we_empty;textures;Mandatory;reject;maps/invalid/t_we_empty.cub;"WE: empty; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_we_text;textures;Mandatory;reject;maps/invalid/t_we_text.cub;"WE: text; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_ea_missing;textures;Mandatory;reject;maps/invalid/t_ea_missing.cub;"EA: missing; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_ea_directory;textures;Mandatory;reject;maps/invalid/t_ea_directory.cub;"EA: directory; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_ea_empty;textures;Mandatory;reject;maps/invalid/t_ea_empty.cub;"EA: empty; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_ea_text;textures;Mandatory;reject;maps/invalid/t_ea_text.cub;"EA: text; autres textures valides. Vérifier le nettoyage après échec partiel."
+t_truncated;textures;Exploratoire;reject;maps/exploratory/t_truncated.cub;"XPM intentionnellement mal formé ; comportement de tolérance MLX à discuter, mais aucun crash acceptable."
+t_bad_key;textures;Exploratoire;reject;maps/exploratory/t_bad_key.cub;"XPM intentionnellement mal formé ; comportement de tolérance MLX à discuter, mais aucun crash acceptable."
+rgb_f_negative;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_negative.cub;F mal formé : '-1,20,30'.
+rgb_f_over_255;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_over_255.cub;F mal formé : '256,20,30'.
+rgb_f_huge;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_huge.cub;F mal formé : '99999999999999999999999999999999999999,20,30'.
+rgb_f_int_wrap;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_int_wrap.cub;F mal formé : '4294967296,20,30'.
+rgb_f_short;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_short.cub;F mal formé : '20,30'.
+rgb_f_extra;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_extra.cub;F mal formé : '20,30,40,50'.
+rgb_f_empty_first;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_empty_first.cub;F mal formé : ',20,30'.
+rgb_f_empty_middle;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_empty_middle.cub;F mal formé : '20,,30'.
+rgb_f_empty_last;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_empty_last.cub;F mal formé : '20,30,'.
+rgb_f_double_comma;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_double_comma.cub;F mal formé : '20,,30,40'.
+rgb_f_trailing_comma;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_trailing_comma.cub;F mal formé : '20,30,40,'.
+rgb_f_letters;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_letters.cub;F mal formé : 'red,20,30'.
+rgb_f_alpha_suffix;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_alpha_suffix.cub;F mal formé : '20,30,40abc'.
+rgb_f_decimal;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_decimal.cub;F mal formé : '20.5,30,40'.
+rgb_f_hex;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_hex.cub;F mal formé : '0xFF,20,30'.
+rgb_f_scientific;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_scientific.cub;F mal formé : '1e2,30,40'.
+rgb_f_no_commas;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_no_commas.cub;F mal formé : '20 30 40'.
+rgb_f_semicolon;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_semicolon.cub;"F mal formé : '20;30;40'."
+rgb_f_sign_only;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_sign_only.cub;F mal formé : '-,30,40'.
+rgb_f_missing;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_missing.cub;F mal formé : ''.
+rgb_f_double_sign;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_double_sign.cub;F mal formé : '--1,30,40'.
+rgb_f_spaces_only;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_spaces_only.cub;F mal formé : '   '.
+rgb_f_unicode_digits;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_f_unicode_digits.cub;F mal formé : '２０,30,40'.
+rgb_c_over_255;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_over_255.cub;C mal formé : '20,30,256'.
+rgb_c_negative;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_negative.cub;C mal formé : '20,-1,40'.
+rgb_c_missing;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_missing.cub;C mal formé : ''.
+rgb_c_int_wrap;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_int_wrap.cub;C mal formé : '20,4294967296,0'.
+rgb_c_alpha_suffix;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_alpha_suffix.cub;C mal formé : '20,30,40abc'.
+rgb_c_extra;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_extra.cub;C mal formé : '20,30,40,50'.
+rgb_c_empty_middle;identifiants / RGB;Mandatory;reject;maps/invalid/rgb_c_empty_middle.cub;C mal formé : '20,,40'.
+rgb_plus;identifiants / RGB;Exploratoire;reject;maps/exploratory/rgb_plus.cub;Signe + : format numérique non explicitement tranché.
+m_top_hole;géométrie;Mandatory;reject;maps/invalid/m_top_hole.cub;Trou au bord supérieur.
+m_bottom_hole;géométrie;Mandatory;reject;maps/invalid/m_bottom_hole.cub;Trou au bord inférieur.
+m_left_hole;géométrie;Mandatory;reject;maps/invalid/m_left_hole.cub;Trou à gauche.
+m_right_hole;géométrie;Mandatory;reject;maps/invalid/m_right_hole.cub;Trou à droite.
+m_spawn_on_border;géométrie;Mandatory;reject;maps/invalid/m_spawn_on_border.cub;Spawn sur le bord.
+m_short_row;géométrie;Mandatory;reject;maps/invalid/m_short_row.cub;Ligne finale courte : accès à une coordonnée inexistante.
+m_void_inside;géométrie;Mandatory;reject;maps/invalid/m_void_inside.cub;Espace à côté d’une case jouable.
+m_void_trailing;géométrie;Mandatory;reject;maps/invalid/m_void_trailing.cub;Espaces en fin de ligne atteignables.
+m_void_leading;géométrie;Mandatory;reject;maps/invalid/m_void_leading.cub;Espace au début de ligne adjacent à une zone jouable.
+m_unreachable_open;géométrie;Mandatory;reject;maps/invalid/m_unreachable_open.cub;Trou dans une chambre inaccessible : toute la carte doit être entourée.
+m_no_spawn;géométrie;Mandatory;reject;maps/invalid/m_no_spawn.cub;Aucun joueur.
+m_duplicate_spawn;géométrie;Mandatory;reject;maps/invalid/m_duplicate_spawn.cub;Deux orientations de joueur.
+m_same_spawn_twice;géométrie;Mandatory;reject;maps/invalid/m_same_spawn_twice.cub;Deux apparitions N.
+m_all_walls;géométrie;Mandatory;reject;maps/invalid/m_all_walls.cub;Pas de position de départ.
+m_one_char;géométrie;Mandatory;reject;maps/invalid/m_one_char.cub;Carte d’une seule case, ouverte.
+m_char_digit2;géométrie;Mandatory;reject;maps/invalid/m_char_digit2.cub;Caractère interdit dans le mandatory : '2'.
+m_char_lowercase;géométrie;Mandatory;reject;maps/invalid/m_char_lowercase.cub;Caractère interdit dans le mandatory : 'n'.
+m_char_tab;géométrie;Mandatory;reject;maps/invalid/m_char_tab.cub;Caractère interdit dans le mandatory : '\t'.
+m_char_hash;géométrie;Mandatory;reject;maps/invalid/m_char_hash.cub;Caractère interdit dans le mandatory : '#'.
+m_char_punct;géométrie;Mandatory;reject;maps/invalid/m_char_punct.cub;Caractère interdit dans le mandatory : '!'.
+m_char_unicode;géométrie;Mandatory;reject;maps/invalid/m_char_unicode.cub;Caractère interdit dans le mandatory : 'é'.
+m_char_door;géométrie;Mandatory;reject;maps/invalid/m_char_door.cub;Caractère interdit dans le mandatory : 'D'.
+m_blank_middle;géométrie;Mandatory;reject;maps/invalid/m_blank_middle.cub;Ligne vide au milieu de la carte crée une fuite.
+m_after_map_header;géométrie;Mandatory;reject;maps/invalid/m_after_map_header.cub;Identifiant après la carte (la carte doit être la dernière partie).
+m_header_inside_map;géométrie;Mandatory;reject;maps/invalid/m_header_inside_map.cub;Un identifiant obligatoire apparaît après le début de la carte.
+m_trailing_garbage;géométrie;Mandatory;reject;maps/invalid/m_trailing_garbage.cub;Texte non autorisé après les murs.
+m_second_map;géométrie;Mandatory;reject;maps/invalid/m_second_map.cub;Une deuxième carte avec un second spawn.
+m_embedded_nul;géométrie;Mandatory;reject;maps/invalid/m_embedded_nul.cub;"NUL intégré dans une ligne de map ; un parseur C ne doit pas masquer le reste."
+m_trailing_blank;géométrie;Exploratoire;accept;maps/exploratory/m_trailing_blank.cub;Lignes vides après la carte : interprétation dépendante du correcteur.
+fuzz_01;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_01.cub;Seed 4203, 20×11, mutation (19,4). Une case de périmètre remplacée par 0.
+fuzz_02;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_02.cub;Seed 4203, 8×7, mutation (3,5). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_03;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_03.cub;Seed 4203, 19×25, mutation (7,16). Deuxième spawn à position aléatoire.
+fuzz_04;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_04.cub;Seed 4203, 9×17, mutation (4,8). Caractère non autorisé injecté au centre.
+fuzz_05;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_05.cub;Seed 4203, 13×16, mutation (12,12). Une case de périmètre remplacée par 0.
+fuzz_06;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_06.cub;Seed 4203, 20×12, mutation (1,1). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_07;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_07.cub;Seed 4203, 19×22, mutation (1,3). Deuxième spawn à position aléatoire.
+fuzz_08;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_08.cub;Seed 4203, 5×7, mutation (2,5). Caractère non autorisé injecté au centre.
+fuzz_09;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_09.cub;Seed 4203, 8×8, mutation (3,7). Une case de périmètre remplacée par 0.
+fuzz_10;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_10.cub;Seed 4203, 9×19, mutation (7,1). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_11;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_11.cub;Seed 4203, 14×17, mutation (3,7). Deuxième spawn à position aléatoire.
+fuzz_12;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_12.cub;Seed 4203, 14×20, mutation (2,13). Caractère non autorisé injecté au centre.
+fuzz_13;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_13.cub;Seed 4203, 25×8, mutation (15,7). Une case de périmètre remplacée par 0.
+fuzz_14;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_14.cub;Seed 4203, 20×18, mutation (18,12). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_15;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_15.cub;Seed 4203, 26×20, mutation (6,2). Deuxième spawn à position aléatoire.
+fuzz_16;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_16.cub;Seed 4203, 14×8, mutation (10,1). Caractère non autorisé injecté au centre.
+fuzz_17;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_17.cub;Seed 4203, 26×9, mutation (8,8). Une case de périmètre remplacée par 0.
+fuzz_18;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_18.cub;Seed 4203, 23×18, mutation (4,9). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_19;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_19.cub;Seed 4203, 17×12, mutation (10,9). Deuxième spawn à position aléatoire.
+fuzz_20;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_20.cub;Seed 4203, 12×9, mutation (9,2). Caractère non autorisé injecté au centre.
+fuzz_21;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_21.cub;Seed 4203, 12×8, mutation (11,5). Une case de périmètre remplacée par 0.
+fuzz_22;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_22.cub;Seed 4203, 10×7, mutation (5,3). Espace dans une pièce ouverte (voisins accessibles).
+fuzz_23;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_23.cub;Seed 4203, 14×6, mutation (1,3). Deuxième spawn à position aléatoire.
+fuzz_24;mutations reproductibles;Mandatory;reject;maps/invalid/fuzz_24.cub;Seed 4203, 18×23, mutation (10,11). Caractère non autorisé injecté au centre.

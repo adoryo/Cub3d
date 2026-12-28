@@ -1,0 +1,146 @@
+[
+  {
+    "id": "t_no_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_no_directory",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_no_empty",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_no_text",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_so_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_so_directory",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_so_empty",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_so_text",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_we_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.002,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_we_directory",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_we_empty",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_we_text",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_ea_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_ea_directory",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_ea_empty",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_ea_text",
+    "niveau": "mandatory",
+    "etat": "WARN",
+    "secondes": 0.016,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_truncated",
+    "niveau": "exploratoire",
+    "etat": "WARN",
+    "secondes": 0.032,
+    "code": 0,
+    "detail": "message Error explicite mais sortie 0 ; statut exact non imposé"
+  },
+  {
+    "id": "t_bad_key",
+    "niveau": "exploratoire",
+    "etat": "FAIL",
+    "secondes": 2.467,
+    "code": 0,
+    "detail": "rejet sans diagnostic Error suivi d'un message"
+  }
+]

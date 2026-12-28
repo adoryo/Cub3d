@@ -1,0 +1,10 @@
+[
+  {
+    "id": "m_unreachable_open",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  }
+]

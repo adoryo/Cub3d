@@ -1,0 +1,2 @@
+﻿id;niveau;etat;secondes;code;detail
+t_ea_empty;mandatory;FAIL;0.415;97;Valgrind signale une erreur mémoire ou une fuite (voir .valgrind.log)

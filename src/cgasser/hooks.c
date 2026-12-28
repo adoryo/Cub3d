@@ -6,7 +6,7 @@
 /*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:32:27 by cgasser           #+#    #+#             */
-/*   Updated: 2026/12/21 14:22:07 by cgasser          ###   ####lausanne.ch   */
+/*   Updated: 2026/12/28 08:38:36 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,10 @@ int	ft_key_release(int key, t_data *data)
 int	ft_loop_hook(t_data *data)
 {
 	if (data->keys.esc)
-		return (ft_kill_mlx(data), 0);
+	{
+		mlx_loop_end(data->display.mlx_ptr);
+		return (0);
+	}
 	update_delta_time(data);
 	if (!data->focused)
 		return (0);

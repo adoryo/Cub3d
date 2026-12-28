@@ -1,0 +1,28 @@
+﻿ID;Map;Procédure;Attendu;Résultat PASS/FAIL/NA;Observations
+R01;v_spawn_n / s / e / w;Lancer les 4 cartes, relire l'orientation de la position initiale.;"Départ conforme au caractère de spawn ; regarder N touche d'abord la face d'un mur tournée vers S, etc. (convention de ton DDA ci-dessous).";;
+R02;v_spawn_n;Faire un tour complet avec les flèches.;Les 4 textures apparaissent sur les bonnes faces, orientation stable, aucune image fantôme ou crash.;;
+R03;v_minimum;Tourner dans la cellule de 1×1 (sans chercher à quitter la cellule).;Mur très grand, clipping stable, pas de déformation qui repositionne systématiquement le haut du motif, pas de segmentation fault.;;
+R04;v_corner_near;Tourner près du coin, avancer/reculer dans l'espace libre.;"Le centre de la texture reste cohérent lors du rapprochement ; ni hors-limites ni bandes noires parasites.";;
+R05;v_odd_textures;Tourner sur 360°, reculer et se rapprocher des murs.;"Les textures 13×29, 97×17, 17×97 et 1×1 sont correctement mappées sur les faces respectives ; aucun postulat de 64×64.";;
+R06;v_rgb_channels / v_rgb_other_channels;Observer sol et plafond.;F rouge, C bleu puis F vert, C rouge. Pas d'inversion R/B, pas de couleur du mur utilisée en fond.;;
+R07;v_rgb_boundaries;Observer sol et plafond.;Noir et blanc corrects.;;
+R08;v_spawn_n;"Fermer avec ESC ; relancer, fermer avec la croix.";Retour au shell propre, sans crash et sans fuite issue du projet.;;
+R09;v_irregular / v_ragged_right / v_space_courtyard;Parcourir les couloirs accessibles en évitant les murs.;Aucune lecture hors limite de ligne et pas de mur manquant.;;
+R10;v_labyrinth;W/A/S/D, flèches, plusieurs minutes.;"W avant, S arrière, A gauche, D droite selon le regard ; rotation cohérente. Aucun déplacement impossible à contrôler.";;
+R11;v_spawn_n;Regarder perpendiculairement un mur plat.;Limite supérieure et inférieure droites : pas de fort fish-eye à gauche/droite.;;
+R12;v_spawn_n;Tourner légèrement vers un mur à angle oblique.;Bords perspectifs cohérents. Une courbure résiduelle peut révéler un placement uniforme des rayons en angle au lieu de positions uniformes sur le plan de projection.;;
+R13;v_diagonal_corner;Balayer très lentement un coin vers une diagonale, puis refaire dans l'autre sens.;"Aucune fente claire instantanée ni saut aberrant de distance ; comparaison des intersections H/V quasi égales.";;
+R14;v_long_corridor_east / v_long_corridor_south;Regard initial exactement axial, tourner par petits pas.;"Pas de NaN, division par zéro bloquante ou DDA qui boucle ; mur éloigné visible, sans dépasser la map.";;
+R15;v_wide_room;Se placer loin d'un mur puis avancer lentement.;"Les colonnes de texture sont échantillonnées même si hauteur projetée < taille de texture ; pas de trou d'une ligne au-dessus/en dessous.";;
+R16;v_corner_near;Aller vers le bord d'un mur, rester dans l'espace libre, tourner progressivement.;Quand le mur dépasse 720 px (ou hauteur réelle de fenêtre), seul le milieu visible apparaît, le haut et le bas du motif sortent progressivement.;;
+R17;v_pillars;Tourner et se déplacer parmi les piliers.;Occlusion : le premier mur rencontré masque ceux derrière, pas de texture qui traverse le premier mur.;;
+R18;v_spawn_n;Observer le raccord mur/plafond et mur/sol tout en avançant très lentement.;"Aucune ligne noire de 1 px ; en particulier lorsque end_y atteint le dernier index et texture_y frôle ht.";;
+R19;v_spawn_n;Tourner longtemps en maintenant une flèche puis dans l'autre sens.;Pas d'accumulation d'erreurs visibles, angles et FOV stables.;;
+R20;v_odd_textures;Sous Valgrind, faire R05 et R16.;"Aucune lecture invalide de texture ; chaque coordonnée X/Y est bornée par wh/ht, non par le stride en octets.";;
+E01;v_spawn_n / au choix;Maintenir W, relâcher. Puis A/D, flèches.;Aucun mouvement résiduel inexpliqué.;;
+E02;v_spawn_n / au choix;Maintenir W + une flèche, relâcher une touche puis l'autre.;"Les deux entrées restent indépendantes ; le jeu répond.";;
+E03;v_spawn_n / au choix;Maintenir W, Alt+Tab, relâcher W hors de la fenêtre, revenir.;"Pas de touche coincée, pas de bond ; fenêtre réactive.";;
+E04;v_spawn_n / au choix;Minimiser 10 s, réafficher, déplacer la fenêtre, alterner rapidement avec une autre application.;Affichage restauré, pas de gros saut de mouvement / freeze.;;
+E05;v_spawn_n / au choix;Quitter avec ESC pendant une rotation ou un déplacement.;Nettoyage propre.;;
+E06;v_spawn_n / au choix;Fermer via la croix immédiatement après le démarrage, puis réessayer après plusieurs minutes.;Nettoyage propre dans les deux cas.;;
+E07;v_spawn_n / au choix;"Sur v_spawn_n, maintenir W pendant 0,5 s en espace libre ; refaire à différentes résolutions et niveaux de charge.";Déplacement dépendant du temps réel et non du nombre de frames (interpréter les collisions et le trajet).;;

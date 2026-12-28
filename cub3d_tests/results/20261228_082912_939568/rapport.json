@@ -1,0 +1,10 @@
+[
+  {
+    "id": "t_no_empty",
+    "niveau": "mandatory",
+    "etat": "FAIL",
+    "secondes": 0.364,
+    "code": 97,
+    "detail": "Valgrind signale une erreur mémoire ou une fuite (voir .valgrind.log)"
+  }
+]

@@ -1,0 +1,20 @@
+==3719== Memcheck, a memory error detector
+==3719== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==3719== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==3719== Command: /home/atrombel/42/4/cub3d/cub3D maps/invalid/rgb_f_scientific.cub
+==3719== Parent PID: 3658
+==3719== 
+==3719== 
+==3719== FILE DESCRIPTORS: 4 open (3 std) at exit.
+==3719== Open file descriptor 3: /home/atrombel/42/4/cub3d/cub3d_tests/results/20261228_084400_040199/rgb_f_scientific.valgrind.log
+==3719==    <inherited from parent>
+==3719== 
+==3719== 
+==3719== HEAP SUMMARY:
+==3719==     in use at exit: 0 bytes in 0 blocks
+==3719==   total heap usage: 61 allocs, 61 frees, 878 bytes allocated
+==3719== 
+==3719== All heap blocks were freed -- no leaks are possible
+==3719== 
+==3719== For lists of detected and suppressed errors, rerun with: -s
+==3719== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

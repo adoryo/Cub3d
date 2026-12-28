@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   world_check_utils.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:55:17 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:55:17 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
@@ -6,7 +17,8 @@ int	world_f_check(char *current_line, int i, t_data *data)
 {
 	if (data->id.f_check_status == true)
 	{
-		print_error_precise("should be only one occurence of F", current_line + i);
+		print_error_precise("should be only one occurence of F",
+			current_line + i);
 		return (1);
 	}
 	i += 2;
@@ -20,7 +32,8 @@ int	world_c_check(char *current_line, int i, t_data *data)
 {
 	if (data->id.c_check_status == true)
 	{
-		print_error_precise("should be only one occurence of C", current_line + i);
+		print_error_precise("should be only one occurence of C",
+			current_line + i);
 		return (1);
 	}
 	i += 2;

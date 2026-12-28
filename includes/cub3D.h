@@ -6,7 +6,7 @@
 /*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/18 13:54:50 by atrombel          #+#    #+#             */
-/*   Updated: 2026/12/23 16:29:48 by atrombel         ###   ########.fr       */
+/*   Updated: 2026/12/27 15:04:23 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,6 +46,7 @@
 # define SOUTH 1
 # define EAST 2
 # define WEST 3
+# define ERROR 4.0
 
 //attention to free les char * liked to " au no ea we so "
 // est ce que je dois stocker les fd des path ?

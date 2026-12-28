@@ -1,0 +1,11 @@
+{
+  "binary": "/home/atrombel/42/4/cub3d/cub3D",
+  "sha256": "b7a3803407f80cbd869466d7b5ba32ef2dd732022d51bd6e038eb4d0e0c799c6",
+  "argv": [
+    "cub3d_tests/run.py",
+    "./cub3D"
+  ],
+  "display": ":0",
+  "planned": 127,
+  "completed": 127
+}

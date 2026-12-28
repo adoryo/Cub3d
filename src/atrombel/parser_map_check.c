@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   parser_map_check.c                                 :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:55:06 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:55:06 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
@@ -9,10 +20,11 @@ int	parser_map_player_check(char *line, t_data *data, int y)
 	i = 0;
 	while (line[i])
 	{
-		if ((line[i] == 'N' || line[i] == 'S' || line[i] == 'E' || line[i] == 'W') && data->map.player_defined == true)
+		if ((line[i] == 'N' || line[i] == 'S' || line[i] == 'E'
+				|| line[i] == 'W') && data->map.player_defined == true)
 			return (print_error_return("redefinition of player found\n", 1));
 		if (line[i] == 'N' || line[i] == 'S'
-					|| line[i] == 'E' || line[i] == 'W')
+			|| line[i] == 'E' || line[i] == 'W')
 		{
 			data->map.player_x = i + 0.5;
 			data->map.player_y = y + 0.5;
@@ -29,6 +41,7 @@ int	parser_map_player_check(char *line, t_data *data, int y)
 	}
 	return (0);
 }
+
 char	**map_copy(char **map)
 {
 	char	**tmp;
@@ -81,6 +94,7 @@ int	map_flood_check(t_data *data)
 	data->map.map_flood_valid = true;
 	flood_fill_map(data, data->map.player_x,
 		data->map.player_y, map_tmp);
+	check_unvisited_cells(data, map_tmp);
 	free_char_array(map_tmp);
 	if (data->map.map_flood_valid == false)
 		return (1);
@@ -92,6 +106,8 @@ int	parser_map_check(t_data *data)
 	int	i;
 
 	i = 0;
+	if (!data->map.map_save)
+		return (print_error_return("No map found\n", 1));
 	while (data->map.map_save[i])
 	{
 		if (parser_map_player_check(data->map.map_save[i], data, i))

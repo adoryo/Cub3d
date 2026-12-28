@@ -1,0 +1,7 @@
+DEBUG current_line = 1111111
+map_save[0] = 1111111
+map_save[1] = 1000001
+map_save[2] = 100N001
+map_save[3] = 111
+Error
+Invalid map, outside map at line 3 column 5

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "v_spawn_n",
+    "niveau": "mandatory",
+    "etat": "FAIL",
+    "secondes": 0.983,
+    "code": 97,
+    "detail": "Valgrind signale une erreur mémoire ou une fuite (voir .valgrind.log)"
+  }
+]

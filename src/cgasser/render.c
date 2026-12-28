@@ -6,7 +6,7 @@
 /*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:38:16 by cgasser           #+#    #+#             */
-/*   Updated: 2026/12/23 12:17:40 by atrombel         ###   ########.fr       */
+/*   Updated: 2026/12/28 09:22:57 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,10 +21,6 @@ void	render_frame(t_data *data)
 {
 	ft_memset(data->display.frame.addr, 0,
 		data->display.frame.sl * WIN_HEIGHT);
-
-	// ft_draw_map(data);
-	// draw_player(data);
-	// draw_direction(data);
 	raycasting_main(data);
 	mlx_put_image_to_window(
 		data->display.mlx_ptr,

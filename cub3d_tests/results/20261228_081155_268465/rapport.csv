@@ -1,0 +1,2 @@
+﻿id;niveau;etat;secondes;code;detail
+m_unreachable_open;mandatory;PASS;0.003;1;rejet propre avec Error et message explicite

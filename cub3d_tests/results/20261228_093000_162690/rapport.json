@@ -1,0 +1,1018 @@
+[
+  {
+    "id": "a_no_argument",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_missing_file",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_directory",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_empty_arg",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_wrong_extension",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_double_extension",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_upper_extension",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_no_dot_extension",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_empty_file",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_spaces_file",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_only_headers",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "a_only_map",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_no",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_no",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_so",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_so",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_we",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_we",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_ea",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_ea",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_f",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_f",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_missing_c",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_duplicate_c",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_unknown",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_wrong_case",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_prefix",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_no_texture_path",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "h_texture_extra_token",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_no_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_no_directory",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_no_empty",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.016,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_no_text",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.016,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_so_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_so_directory",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_so_empty",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.016,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_so_text",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_we_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.004,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_we_directory",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_we_empty",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_we_text",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_ea_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.004,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_ea_directory",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_ea_empty",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "t_ea_text",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.032,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_negative",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_over_255",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_huge",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_int_wrap",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_short",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_extra",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_empty_first",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_empty_middle",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_empty_last",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_double_comma",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_trailing_comma",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.002,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_letters",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_alpha_suffix",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_decimal",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_hex",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_scientific",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.002,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_no_commas",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_semicolon",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_sign_only",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_double_sign",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_spaces_only",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_f_unicode_digits",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_over_255",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_negative",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_missing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_int_wrap",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_alpha_suffix",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_extra",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "rgb_c_empty_middle",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_top_hole",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_bottom_hole",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_left_hole",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_right_hole",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_spawn_on_border",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_short_row",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_void_inside",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_void_trailing",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_void_leading",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_unreachable_open",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_no_spawn",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_duplicate_spawn",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_same_spawn_twice",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_all_walls",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_one_char",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_digit2",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_lowercase",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_tab",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_hash",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_punct",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_unicode",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_char_door",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_blank_middle",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_after_map_header",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_header_inside_map",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_trailing_garbage",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_second_map",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "m_embedded_nul",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.003,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_01",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_02",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_03",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_04",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_05",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_06",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_07",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.004,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_08",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_09",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_10",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_11",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_12",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_13",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_14",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_15",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_16",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_17",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_18",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_19",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_20",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_21",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_22",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_23",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  },
+  {
+    "id": "fuzz_24",
+    "niveau": "mandatory",
+    "etat": "PASS",
+    "secondes": 0.001,
+    "code": 1,
+    "detail": "rejet propre avec Error et message explicite"
+  }
+]

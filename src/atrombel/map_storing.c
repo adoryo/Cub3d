@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   map_storing.c                                      :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:55:00 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:55:00 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
@@ -23,13 +34,14 @@ void	maps_tmp_swap(char **tmp, char **map_save)
 	i = 0;
 	if (!tmp)
 		return ;
-	while(tmp[i])
+	while (tmp[i])
 	{
 		map_save[i] = tmp[i];
 		i++;
 	}
 	free(tmp);
 }
+
 int	map_expand_and_add_line(char *current_line, t_data *data)
 {
 	char	**tmp;
@@ -51,26 +63,23 @@ int	map_expand_and_add_line(char *current_line, t_data *data)
 		print_error("map allocation failed\n");
 		return (1);
 	}
-
 	data->map.map_save[data->map.line + 1] = NULL;
 	data->map.line ++;
 	return (0);
 }
 
-int map_storing(char *current_line, t_data *data)
+int	map_storing(char *current_line, t_data *data)
 {
 	int		i;
 
 	i = 0;
 	i = space_newline_skipper(current_line, i);
 	if (current_line[i] == '\0' || current_line[i] == '\n')
-	{
-		data->map.ismap_stored = true;
-		return (0);
-	}
+		return (data->map.ismap_stored = true, 0);
 	i = 0;
 	i = map_line_valid_chars_skipper(current_line, i);
-	if ((current_line[i] == '\0' || current_line[i] == '\n') && data->map.ismap_stored == false)
+	if ((current_line[i] == '\0' || current_line[i] == '\n')
+		&& data->map.ismap_stored == false)
 	{
 		if (map_expand_and_add_line(current_line, data) == 1)
 		{
@@ -85,10 +94,3 @@ int map_storing(char *current_line, t_data *data)
 	}
 	return (0);
 }
-// penser a cehcker ce genre de map
-
-//     1111111111111111111   1 ici le 1 isole invalide !
-// 10000000000000000001
-// 10000000000000000001
-// 1111111111111111111111111111111111111111
-// 11111111111111111111

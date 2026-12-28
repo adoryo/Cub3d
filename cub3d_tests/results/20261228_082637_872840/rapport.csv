@@ -1,0 +1,33 @@
+﻿id;niveau;etat;secondes;code;detail
+v_spawn_n;mandatory;PASS;0.422;0;fenêtre ouverte puis fermée via ESC
+v_spawn_s;mandatory;PASS;0.431;0;fenêtre ouverte puis fermée via ESC
+v_spawn_e;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_spawn_w;mandatory;PASS;0.429;0;fenêtre ouverte puis fermée via ESC
+v_minimum;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_subject_example;mandatory;PASS;0.432;0;fenêtre ouverte puis fermée via ESC
+v_irregular;mandatory;PASS;0.434;0;fenêtre ouverte puis fermée via ESC
+v_ragged_right;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_space_courtyard;mandatory;PASS;0.431;0;fenêtre ouverte puis fermée via ESC
+v_trailing_spaces;mandatory;PASS;0.433;0;fenêtre ouverte puis fermée via ESC
+v_no_final_newline;mandatory;PASS;0.435;0;fenêtre ouverte puis fermée via ESC
+v_header_order;mandatory;PASS;0.438;0;fenêtre ouverte puis fermée via ESC
+v_rgb_boundaries;mandatory;PASS;0.433;0;fenêtre ouverte puis fermée via ESC
+v_rgb_channels;mandatory;PASS;0.434;0;fenêtre ouverte puis fermée via ESC
+v_rgb_other_channels;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_odd_textures;mandatory;PASS;0.432;0;fenêtre ouverte puis fermée via ESC
+v_long_corridor_east;mandatory;PASS;0.432;0;fenêtre ouverte puis fermée via ESC
+v_long_corridor_south;mandatory;PASS;0.431;0;fenêtre ouverte puis fermée via ESC
+v_wide_room;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_corner_near;mandatory;PASS;0.431;0;fenêtre ouverte puis fermée via ESC
+v_pillars;mandatory;PASS;0.43;0;fenêtre ouverte puis fermée via ESC
+v_diagonal_corner;mandatory;PASS;0.431;0;fenêtre ouverte puis fermée via ESC
+v_labyrinth;mandatory;PASS;0.426;0;fenêtre ouverte puis fermée via ESC
+v_disconnected_closed;exploratoire;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_all_same_texture;exploratoire;PASS;0.427;0;fenêtre ouverte puis fermée via ESC
+v_crlf;exploratoire;PASS;0.427;0;fenêtre ouverte puis fermée via ESC
+v_header_tabs;exploratoire;FAIL;0.131;1;sortie avant ouverture d'une fenêtre
+v_rgb_spaces;exploratoire;PASS;0.415;0;fenêtre ouverte puis fermée via ESC
+v_rgb_leading_zero;exploratoire;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_rgb_same;exploratoire;PASS;0.428;0;fenêtre ouverte puis fermée via ESC
+v_stress_256;exploratoire;PASS;0.528;0;fenêtre ouverte puis fermée via ESC
+v_stress_very_long_line;exploratoire;FAIL;0.235;1;sortie avant ouverture d'une fenêtre

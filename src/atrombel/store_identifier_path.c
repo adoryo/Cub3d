@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   store_identifier_path.c                            :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:55:16 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:55:16 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
@@ -10,12 +21,7 @@
 //mode 5 = C
 int	store_identifier_path(char *current_line, int i, t_data *data, int mode)
 {
-	// printf("1 i = %d\n", i);
 	i = space_newline_skipper(current_line, i);
-		// printf("2 i = %d\n", i);
-		// printf("2 current_line[i] = %c\n", current_line[i]);
-		// printf("2 current_line[i + 1] = %c\n", current_line[i + 1]);
-				// printf("-----------\n");
 	if (current_line[i] == '\0')
 	{
 		print_error("at least one texture path is absent\n");

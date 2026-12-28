@@ -1,0 +1,13 @@
+DEBUG current_line = 1111111111111
+map_save[0] = 1111111111111
+map_save[1] = 1N00100000001
+map_save[2] = 1110101111101
+map_save[3] = 1000101000001
+map_save[4] = 1011101011101
+map_save[5] = 1000001000101
+map_save[6] = 1011111110101
+map_save[7] = 1000000000101
+map_save[8] = 1111111111111
+FOCUS OUT
+FOCUS IN
+end of execution, MAP VALID
