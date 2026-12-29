@@ -36,11 +36,14 @@ int	ft_focus_in(t_data *data);
 void	ft_update_rotation(t_data *data);
 void	ft_update_movement(t_data *data);
 
+void	ft_draw_minimap(t_data *data);
+
 void	render_frame(t_data *data);
 int	ft_draw_circle(t_display *display, int cx, int cy, int radius);
 int	ft_draw_wall(t_display *display, int i, int j);
 int	ft_draw_line(t_img *img, int x0, int y0, int x1, int y1,
 		 unsigned int color);
+int	ft_pixel_put(t_img *img, int x, int y, unsigned int color);
 
 int	ft_abs_int(int n);
 int	ft_max_int(int i, int j);

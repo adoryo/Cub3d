@@ -37,6 +37,7 @@
 
 # define PLAYER_RADIUS 0.125
 
+//Raycasting
 # define PI 3.141592653589793
 # define FOV (PI / 3.0)
 # define EPSILON 0.0000000001// Tolerance for floating-point approximations near zero.
@@ -46,6 +47,19 @@
 # define SOUTH 1
 # define EAST 2
 # define WEST 3
+
+//Minimap
+# define MM_RADIUS 100
+# define MM_SCALE 20
+# define MM_MARGIN 20
+
+# define MM_CENTER_X (MM_MARGIN + MM_RADIUS)
+# define MM_CENTER_Y (MM_MARGIN + MM_RADIUS)
+# define MM_PLAYER_RADIUS 4
+# define MM_DIRECTION_LENGTH 25
+
+# define MM_CONE_COLOR 0xFFFF00
+# define MM_CONE_ALPHA 0.35
 
 //attention to free les char * liked to " au no ea we so "
 // est ce que je dois stocker les fd des path ?
@@ -140,6 +154,14 @@ typedef struct s_mouse
 {
 	int	delta_x;
 }	t_mouse;
+
+//Cone of the FOV in the minimap
+typedef struct s_cone
+{
+	double	dir_x;
+	double	dir_y;
+	double	cos_half_fov_sq;
+}	t_cone;
 
 //keep track of time between frame, in second
 typedef struct s_time

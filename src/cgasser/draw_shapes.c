@@ -12,8 +12,6 @@
 
 #include "cgasser.h"
 
-int	ft_pixel_put(t_img *img, int x, int y, unsigned int color);
-
 int	ft_draw_wall(t_display *display, int i, int j)
 {
 	int	x;

@@ -26,6 +26,7 @@ void	render_frame(t_data *data)
 	// draw_player(data);
 	// draw_direction(data);
 	raycasting_main(data);
+	ft_draw_minimap(data);
 	mlx_put_image_to_window(
 		data->display.mlx_ptr,
 		data->display.win_ptr,

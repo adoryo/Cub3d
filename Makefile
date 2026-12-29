@@ -68,7 +68,8 @@ CGASSER_CFILES =	ft_game.c \
 					raycasting_init.c \
 					raycasting_dda.c \
 					rendering_3d.c \
-					texture_loading.c
+					texture_loading.c \
+					minimap.c
 
 CGASSER_OBJS = $(addprefix $(CGASSER_OBJ_DIR)/, $(CGASSER_CFILES:.c=.o))
 CGASSER_NAME = cgasser
