@@ -1,0 +1,16 @@
+NO ./texture/wall_pixelised_backroom.xpm
+SO ./texture/wall_pixelised_backroom.xpm
+WE ./texture/wall_pixelised_backroom.xpm
+EA ./texture/wall_pixelised_backroom.xpm
+F 2,25,67
+C 0,200,30
+
+111111111
+100000001
+100000001
+100000001
+1000S0001
+100000001
+100000001
+100000001
+111111111

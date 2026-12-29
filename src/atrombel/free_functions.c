@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   free_functions.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:54:55 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:54:55 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
@@ -26,6 +37,7 @@ void	ft_gnl_flush(int fd)
 		free(line);
 	}
 }
+
 int	parser_cleanup_error(t_data *data, char *current_line)
 {
 	if (current_line)

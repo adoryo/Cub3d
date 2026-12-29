@@ -1,7 +1,17 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   is_next_line_map.c                                 :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:54:59 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:54:59 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
-
 
 int	init_map(char *current_line, t_data *data)
 {
@@ -23,13 +33,12 @@ int	init_map(char *current_line, t_data *data)
 
 int	is_next_line_map(char *current_line, t_data *data)
 {
-	int i;
+	int	i;
 
 	i = 0;
-	printf("DEBUG current_line = %s\n", current_line);
 	while ((current_line[i] == ' '
 			|| current_line[i] == '1')
-			&& (current_line[i] != '\0'))
+		&& (current_line[i] != '\0'))
 		i++;
 	if (i > 0 && (current_line[i] == '\0'
 			|| current_line[i] == '\n'
@@ -41,4 +50,3 @@ int	is_next_line_map(char *current_line, t_data *data)
 		return (1);
 	}
 }
-

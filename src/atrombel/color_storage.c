@@ -1,11 +1,21 @@
-
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   color_storage.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:54:52 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:54:52 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
 
 int	result_check(char *current_line, int *result, int i, bool *is_nbr)
 {
-	while(current_line[i] >= '0' && current_line[i] <= '9')
+	while (current_line[i] >= '0' && current_line[i] <= '9')
 	{
 		if (*is_nbr == false)
 			*is_nbr = true;
@@ -19,11 +29,11 @@ int	result_check(char *current_line, int *result, int i, bool *is_nbr)
 
 void	result_storage_f(t_data *data, bool *is_nbr, int *result, int *i)
 {
-		data->id.f[data->id.f_count] = *result;
-		*is_nbr = false;
-		*result = 0;
-		data->id.f_count++;
-		(*i)++;
+	data->id.f[data->id.f_count] = *result;
+	*is_nbr = false;
+	*result = 0;
+	data->id.f_count++;
+	(*i)++;
 }
 
 int	color_storage_f(char *current_line, t_data *data, int i)
@@ -33,7 +43,7 @@ int	color_storage_f(char *current_line, t_data *data, int i)
 
 	result = 0;
 	is_nbr = false;
-	while(data->id.f_count != 3)
+	while (data->id.f_count != 3)
 	{
 		i = space_newline_skipper(current_line, i);
 		i = result_check(current_line, &result, i, &is_nbr);
@@ -41,7 +51,7 @@ int	color_storage_f(char *current_line, t_data *data, int i)
 		if (!(result >= 0 && result <= 255))
 			return (print_error_return("invalid F color\n", 1));
 		if (current_line[i] == ',' && current_line[i] != '\0'
-							&& data->id.f_count != 2 && is_nbr == true)
+			&& data->id.f_count != 2 && is_nbr == true)
 			result_storage_f(data, &is_nbr, &result, &i);
 		else if (data->id.f_count == 2
 			&& is_nbr == true
@@ -55,11 +65,11 @@ int	color_storage_f(char *current_line, t_data *data, int i)
 
 void	result_storage_c(t_data *data, bool *is_nbr, int *result, int *i)
 {
-		data->id.c[data->id.c_count] = *result;
-		*is_nbr = false;
-		*result = 0;
-		data->id.c_count++;
-		(*i)++;
+	data->id.c[data->id.c_count] = *result;
+	*is_nbr = false;
+	*result = 0;
+	data->id.c_count++;
+	(*i)++;
 }
 
 int	color_storage_c(char *current_line, t_data *data, int i)
@@ -69,7 +79,7 @@ int	color_storage_c(char *current_line, t_data *data, int i)
 
 	result = 0;
 	is_nbr = false;
-	while(data->id.c_count != 3)
+	while (data->id.c_count != 3)
 	{
 		i = space_newline_skipper(current_line, i);
 		i = result_check(current_line, &result, i, &is_nbr);
@@ -77,7 +87,7 @@ int	color_storage_c(char *current_line, t_data *data, int i)
 		if (!(result >= 0 && result <= 255))
 			return (print_error_return("invalid C color\n", 1));
 		if (current_line[i] == ',' && current_line[i] != '\0'
-							&& data->id.c_count != 2 && is_nbr == true)
+			&& data->id.c_count != 2 && is_nbr == true)
 			result_storage_c(data, &is_nbr, &result, &i);
 		else if (data->id.c_count == 2
 			&& is_nbr == true

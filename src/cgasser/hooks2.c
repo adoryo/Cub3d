@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   hooks2.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: cgasser <cgasser@student.42lausanne.ch>    +#+  +:+       +#+        */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 14:17:46 by cgasser           #+#    #+#             */
-/*   Updated: 2026/12/21 14:22:08 by cgasser          ###   ####lausanne.ch   */
+/*   Updated: 2026/12/28 09:22:21 by atrombel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,6 @@ int	ft_focus_in(t_data *data)
 //	mlx_mouse_hide(data->display.mlx_ptr, data->display.win_ptr); //à décomenter sur les ordis de l'école: bug sur wsl: après un focus back in la souris ne marchait plus aveccette ligne
 	mlx_mouse_move(data->display.mlx_ptr, data->display.win_ptr,
 		WIN_WIDTH / 2, WIN_HEIGHT / 2);
-	printf("FOCUS IN\n");
+	//printf("FOCUS IN\n");
 	return (0);
 }

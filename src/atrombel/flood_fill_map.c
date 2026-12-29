@@ -1,7 +1,41 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   flood_fill_map.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/27 13:54:54 by atrombel          #+#    #+#             */
+/*   Updated: 2026/12/27 13:54:54 by atrombel         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "cub3D.h"
 #include "atrombel.h"
 
+void	check_unvisited_cells(t_data *data, char **map_tmp)
+{
+	int	x;
+	int	y;
+
+	x = 0;
+	y = 0;
+	if (!map_tmp)
+		return ;
+	while (map_tmp[y])
+	{
+		while (map_tmp[y][x])
+		{
+			if (map_tmp[y][x] == '0')
+				flood_fill_map(data, x, y, map_tmp);
+			if (data->map.map_flood_valid == false)
+				return ;
+			x++;
+		}
+		y++;
+		x = 0;
+	}
+}
 
 int	flood_utils(t_data *data, int x, int y, char **map)
 {
@@ -15,15 +49,17 @@ int	flood_utils(t_data *data, int x, int y, char **map)
 	{
 		data->map.map_flood_valid = false;
 		if (map[y][x] == '\0')
-			printf("Error\nInvalid map, index line %d and column %d, char '\\0'\n",
-				y, x);
+			printf("Error\nInvalid map, index line %d and column %d, "
+				"char '\\0'\n", y, x);
 		else
-			printf("Error\nInvalid map, index line %d and column %d, char '%c'\n",
-		y, x, map[y][x]);
+			printf("Error\nInvalid map,"
+				" index line %d and column %d, char '%c'\n",
+				y, x, map[y][x]);
 		return (1);
 	}
 	return (0);
 }
+
 void	flood_fill_map(t_data *data, int x, int y, char **map)
 {
 	if (data->map.map_flood_valid == false)
@@ -44,4 +80,3 @@ void	flood_fill_map(t_data *data, int x, int y, char **map)
 	flood_fill_map(data, x, y + 1, map);
 	flood_fill_map(data, x, y - 1, map);
 }
-
