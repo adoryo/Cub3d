@@ -61,22 +61,3 @@ void	draw_player(t_data *data)
 	ft_draw_circle(&data->display, screen_x, screen_y,
 		data->display.scale / 8);
 }
-
-// a delet esi unuse
-void	draw_direction(t_data *data)
-{
-	int	start_x;
-	int	start_y;
-	int	end_x;
-	int	end_y;
-
-	start_x = (int)(data->player.x * data->display.scale);
-	start_y = (int)(data->player.y * data->display.scale);
-	end_x = start_x
-		+ (int)(cos(data->player.angle) * DIRECTION_LENGTH);
-	end_y = start_y
-		+ (int)(sin(data->player.angle) * DIRECTION_LENGTH);
-	ft_draw_line(&data->display.frame,
-		start_x, start_y, end_x, end_y, YELLOW);
-	return ;
-}

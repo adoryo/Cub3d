@@ -16,19 +16,16 @@
 // just to visually see the rays
 void	draw_ray(t_data *data, double dist_wall)
 {
-	int	start_x;
-	int	start_y;
-	int	end_x;
-	int	end_y;
+	int	x[2];
+	int	y[2];
 
-	start_x = (int)(data->player.x * data->display.scale);
-	start_y = (int)(data->player.y * data->display.scale);
-	end_x = start_x
+	x[0] = (int)(data->player.x * data->display.scale);
+	y[0] = (int)(data->player.y * data->display.scale);
+	x[1] = x[0]
 		+ (int)(cos(data->ray.angle_abs) * dist_wall * data->display.scale);
-	end_y = start_y
+	y[1] = y[0]
 		+ (int)(sin(data->ray.angle_abs) * dist_wall * data->display.scale);
-	ft_draw_line(&data->display.frame,
-		start_x, start_y, end_x, end_y, YELLOW);
+	ft_draw_line(&data->display.frame, x, y, YELLOW);
 	return ;
 }
 

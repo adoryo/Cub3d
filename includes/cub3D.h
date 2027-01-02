@@ -80,10 +80,10 @@ typedef struct s_identifier
 	int		c[3];
 	int		c_count;
 	bool	c_check_status;
-	int 	floor_color;
-	int 	ceiling_color;
+	int		floor_color;
+	int		ceiling_color;
 
-} t_identifier;
+}	t_identifier;
 
 // line is the nuber of line from line 0 to line x of the mab
 typedef struct s_map
@@ -118,14 +118,14 @@ typedef struct s_img
 //display settings
 typedef struct s_display
 {
-	void		*mlx_ptr; //mlx objet ptr
-	void		*win_ptr; //window ptr
+	void		*mlx_ptr;//mlx objet ptr
+	void		*win_ptr;//window ptr
 	t_img		frame;//frame (mlx image pushed to the window)
 	int			scale;//scale factor between the map and the frame
-	t_img		tex_north; // Loaded north-facing wall texture
-	t_img		tex_south; // Loaded south-facing wall texture
-	t_img		tex_west;  // Loaded west-facing wall texture
-	t_img		tex_east;  // Loaded east-facing wall texture
+	t_img		tex_north;// Loaded north-facing wall texture
+	t_img		tex_south;// Loaded south-facing wall texture
+	t_img		tex_west;// Loaded west-facing wall texture
+	t_img		tex_east;// Loaded east-facing wall texture
 }	t_display;
 
 //player settings
@@ -136,7 +136,6 @@ typedef struct s_player
 	double	angle;//player angle in radian: 0° is east and 90° (pi/2) is south
 	double	move_speed;//player speed
 	double	rot_speed;//player rotation speed
-
 }	t_player;
 
 //keep in memory which keys are pressed or released (1 = pressed, 0 = released)
@@ -189,8 +188,6 @@ typedef struct s_ray
 	double	hit_x;// Wall intersection X
 	double	hit_y;// Wall intersection Y
 	int		texture_x; // Horizontal pixel index in the selected texture
-
-
 }	t_ray;
 
 typedef struct s_rendering

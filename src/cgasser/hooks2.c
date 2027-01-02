@@ -33,7 +33,6 @@ int	ft_focus_out(t_data *data)
 	ft_bzero(&data->keys, sizeof(t_keys));
 	data->mouse.delta_x = 0;
 	mlx_mouse_show(data->display.mlx_ptr, data->display.win_ptr);
-	printf("FOCUS OUT\n");
 	return (0);
 }
 
@@ -44,6 +43,5 @@ int	ft_focus_in(t_data *data)
 //	mlx_mouse_hide(data->display.mlx_ptr, data->display.win_ptr); //à décomenter sur les ordis de l'école: bug sur wsl: après un focus back in la souris ne marchait plus aveccette ligne
 	mlx_mouse_move(data->display.mlx_ptr, data->display.win_ptr,
 		WIN_WIDTH / 2, WIN_HEIGHT / 2);
-	//printf("FOCUS IN\n");
 	return (0);
 }

@@ -13,7 +13,7 @@
 #include "cgasser.h"
 #include "atrombel.h"
 
-unsigned	int	ft_pixel_get_color(t_img *texture, int x, int y)
+unsigned int	ft_pixel_get_color(t_img *texture, int x, int y)
 {
 	if (x < 0 || x >= texture->wh || y < 0 || y >= texture->ht)
 		return (0);
@@ -21,17 +21,27 @@ unsigned	int	ft_pixel_get_color(t_img *texture, int x, int y)
 		(texture->addr + x * (texture->bpp / 8) + y * texture->sl));
 }
 
-void	draw_floor_ceiling(t_data	*data)
+void	draw_floor_ceiling(t_data *data)
 {
+	int	x[2];
+	int	y[2];
+
 	if (data->render.start_y > 0)
-		ft_draw_line(&data->display.frame, data->render.column_x, 0,
-			data->render.column_x, data->render.start_y - 1,
-			data->id.ceiling_color);
+	{
+		x[0] = data->render.column_x;
+		y[0] = 0;
+		x[1] = data->render.column_x;
+		y[1] = data->render.start_y - 1;
+		ft_draw_line(&data->display.frame, x, y, data->id.ceiling_color);
+	}
 	if ((data->render.end_y < WIN_HEIGHT - 1))
-		ft_draw_line(&data->display.frame, data->render.column_x,
-			data->render.end_y + 1,
-			data->render.column_x, WIN_HEIGHT - 1,
-			data->id.floor_color);
+	{
+		x[0] = data->render.column_x;
+		y[0] = data->render.end_y + 1;
+		x[1] = data->render.column_x;
+		y[1] = WIN_HEIGHT - 1;
+		ft_draw_line(&data->display.frame, x, y, data->id.floor_color);
+	}
 }
 
 //double	texture_scale; Vertical texture scaling factor

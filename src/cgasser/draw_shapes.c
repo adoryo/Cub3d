@@ -62,29 +62,27 @@ int	ft_draw_circle(t_display *display, int cx, int cy, int radius)
 	return (0);
 }
 
-int	ft_draw_line(t_img *img, int x0, int y0, int x1, int y1,
-		unsigned int color)
+int	ft_draw_line(t_img *img, int x[2], int y[2], unsigned int color)
 {
-	double	x;
-	double	y;
+	double	p[2];
 	double	x_inc;
 	double	y_inc;
 	int		steps;
 	int		i;
 
-	steps = ft_max_int(ft_abs_int(x1 - x0), ft_abs_int(y1 - y0));
+	steps = ft_max_int(ft_abs_int(x[1] - x[0]), ft_abs_int(y[1] - y[0]));
 	if (steps == 0)
 		return (0);
-	x_inc = (double)(x1 - x0) / steps;
-	y_inc = (double)(y1 - y0) / steps;
-	x = x0;
-	y = y0;
+	x_inc = (double)(x[1] - x[0]) / steps;
+	y_inc = (double)(y[1] - y[0]) / steps;
+	p[0] = x[0];
+	p[1] = y[0];
 	i = 0;
 	while (i <= steps)
 	{
-		ft_pixel_put(img, (int)x, (int)y, color);
-		x += x_inc;
-		y += y_inc;
+		ft_pixel_put(img, (int)p[0], (int)p[1], color);
+		p[0] += x_inc;
+		p[1] += y_inc;
 		i++;
 	}
 	return (0);

@@ -6,7 +6,7 @@
 /*   By: atrombel <atrombel@student.42lausanne.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/05 15:30:45 by cgasser           #+#    #+#             */
-/*   Updated: 2026/12/28 08:18:18 by atrombel         ###   ########.fr       */
+/*   Updated: 2027/01/02 11:19:26 by cgasser          ###   ####lausanne.ch   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,9 +41,8 @@ void	ft_draw_minimap(t_data *data);
 void	render_frame(t_data *data);
 int		ft_draw_circle(t_display *display, int cx, int cy, int radius);
 int		ft_draw_wall(t_display *display, int i, int j);
-int		ft_draw_line(t_img *img, int x0, int y0, int x1, int y1,
-		 unsigned int color);
-int	ft_pixel_put(t_img *img, int x, int y, unsigned int color);
+int		ft_draw_line(t_img *img, int x[2], int y[2], unsigned int color);
+int		ft_pixel_put(t_img *img, int x, int y, unsigned int color);
 
 int		ft_abs_int(int n);
 int		ft_max_int(int i, int j);
